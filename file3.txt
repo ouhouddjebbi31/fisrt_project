@@ -1,1 +1,2 @@
 Contenu du fichier 3
+Nouvelle ligne de texte dans file3
